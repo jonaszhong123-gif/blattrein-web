@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- noindex, nicht noaccess: Play verlangt oeffentlich erreichbar, nicht
+     auffindbar. Auf der Seite steht eine Privatanschrift; sie muss dort
+     stehen, sie muss aber nicht in der Google-Suche landen. -->
+<meta name="robots" content="noindex, follow">
+<title>Datenschutzerklärung — Blattrein</title>
+<style>
+:root {
+  --grund: #F0E9D8;
+  --schrift: #1C2B22;
+  --leise: #5C6B60;
+  --linie: #D6CDB8;
+  --gruen: #1E3A2B;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 3rem 1.25rem 5rem;
+  background: var(--grund);
+  color: var(--schrift);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 42rem; margin: 0 auto; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .35rem; }
+h2 { font-size: 1.25rem; margin: 2.75rem 0 .75rem;
+     padding-top: 1.25rem; border-top: 1px solid var(--linie); }
+h3 { font-size: 1.02rem; margin: 1.75rem 0 .5rem; color: var(--gruen); }
+p, li { margin: 0 0 .9rem; }
+ul, ol { padding-left: 1.3rem; }
+a { color: var(--gruen); overflow-wrap: anywhere; }
+code { font-size: .92em; background: #E4DCC7; padding: .1em .35em;
+       border-radius: .2em; overflow-wrap: anywhere; }
+.stand { color: var(--leise); font-size: .92rem; margin-bottom: 2.5rem; }
+address { font-style: normal; }
+@media (prefers-color-scheme: dark) {
+  :root { --grund: #141815; --schrift: #E7E3D6; --leise: #9AA79C;
+          --linie: #2E3830; --gruen: #A8C9B0; }
+  code { background: #232B25; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Datenschutzerklärung — Blattrein</h1>
+<p class="stand">Stand: 22. August 2026</p>
+<h2>Wer ist verantwortlich</h2>
+<p>Weibin Zhong<br> Kudlichgasse 45/9<br> 9020 Klagenfurt am Wörthersee<br> Österreich</p>
+<p>E-Mail: zhongweibin@outlook.com</p>
+<p>Es handelt sich um ein privates Entwicklerkonto, kein Unternehmen. Eine Firmenbuchnummer oder UID gibt es daher nicht.</p>
+<h2>Kurzfassung</h2>
+<p><strong>Ihre Dokumente bleiben auf Ihrem Gerät.</strong> Kein Seiteninhalt, kein Dateiname und keine Datei werden übertragen — weder an uns noch an Dritte.</p>
+<p><strong>Die App zeigt Werbung.</strong> Dafür hat sie seit Version 0.1.0 Netzzugang. Das Werbenetz von Google (AdMob) erhält dabei technische Daten Ihres Geräts (siehe unten). Die Werbung erscheint nur auf dem Startbildschirm, niemals neben einem geöffneten Dokument. Die Werbe-ID (Advertising ID) wird <strong>nicht</strong> gelesen; Anzeigen sind nicht personalisiert.</p>
+<p><strong>Werbung entfernen:</strong> einmaliger Kauf in der App. Danach lädt die App keine Anzeigen mehr.</p>
+<p>Es gibt kein Benutzerkonto, keine Registrierung, keine Analyse und keine Absturzberichte.</p>
+<h2>Welche Daten verarbeitet werden</h2>
+<p><strong>Die von Ihnen geöffneten PDF-Dokumente.</strong> Sie wählen eine Datei selbst aus oder teilen sie in die App. Die App legt dafür eine Arbeitskopie im privaten, nur ihr zugänglichen Zwischenspeicher des Geräts an. Diese Arbeitskopie wird gelöscht, sobald ein Export erfolgreich abgeschlossen ist; spätestens beim nächsten Start der App wird der Import-Zwischen- speicher geleert. Über <em>Einstellungen → Zwischenspeicher</em> können Sie ihn jederzeit selbst leeren.</p>
+<p><strong>Die fertige, bereinigte Kopie.</strong> Sie liegt bis zum Speichern oder Teilen ebenfalls im privaten Zwischenspeicher und wird nach kurzer Zeit automatisch gelöscht.</p>
+<p><strong>Die Zuordnungstabelle für die Rückführung</strong> (nur bei „An KI schicken"): Damit Sie eine Antwort der KI später wieder in echte Werte übersetzen können, speichert die App die Zuordnung von Platzhalter zu Originalwert. Diese Tabelle wird mit AES-256-GCM verschlüsselt; der Schlüssel liegt im Android-Schlüsselspeicher des Geräts und verlässt dieses nicht. Die Dateinamen enthalten keinen Dokumentnamen. Sie können gespeicherte Tabellen im Bildschirm „KI-Antwort zurückübersetzen" einzeln löschen.</p>
+<h2>Was das Gerät verlässt — und was nicht</h2>
+<h3>Dokumente: nichts</h3>
+<p>Es gibt in der App keine Stelle, an der Seitentext, Dateibytes oder Dateinamen an eine Netzwerkschnittstelle übergeben werden. Die Texterkennung (ML Kit von Google) läuft vollständig offline; das Erkennungsmodell ist in der App enthalten und wird nicht nachgeladen. Die Zuordnungstabellen für die Rückführung liegen verschlüsselt auf dem Gerät.</p>
+<p>Die App funktioniert vollständig ohne Netzverbindung. Wenn Sie sichergehen wollen: Flugmodus einschalten — Öffnen, Erkennen, Schwärzen, Exportieren und Speichern funktionieren unverändert weiter.</p>
+<h3>Werbung: technische Daten an Google</h3>
+<p>Für die Auslieferung einer Anzeige stellt Ihr Gerät eine Verbindung zu Google her. Google verarbeitet dabei als eigener Verantwortlicher unter anderem Ihre IP-Adresse (und daraus eine grobe, ortsbezogene Zuordnung), Angaben zu Gerät und Betriebssystem sowie den Namen und die Version dieser App. Einzelheiten und die Widerspruchsmöglichkeiten stehen in Googles Datenschutzerklärung: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> und <a href="https://business.safety.google/adsprocessing">https://business.safety.google/adsprocessing</a></p>
+<p>Was dabei <strong>nicht</strong> übertragen wird: irgendetwas aus Ihren Dokumenten. Die Anzeige kennt weder deren Inhalt noch ihre Existenz.</p>
+<p>Drei Entscheidungen begrenzen das bewusst:</p>
+<ol>
+<li><strong>Anzeigen nur auf dem Startbildschirm.</strong> Auf der Durchsicht, im Export und in der KI-Ansicht ist Ihr Dokument sichtbar; dort erscheint keine Anzeige.</li>
+<li><strong>Keine Werbe-ID.</strong> Die Berechtigung <code>com.google.android.gms.permission.AD_ID</code> ist aus der App entfernt. Ohne sie gibt es keine geräteübergreifende Wiedererkennung durch das Werbenetz.</li>
+<li><strong>Nicht personalisiert.</strong> Jede Anzeigenanfrage ist als nicht-personalisiert gekennzeichnet.</li>
+</ol>
+<h3>Einwilligung</h3>
+<p>Vor der ersten Anzeige fragt die App über die Einwilligungsverwaltung von Google (User Messaging Platform) Ihre Einwilligung ab. Ohne Einwilligung wird keine Anzeige geladen; die App funktioniert dann unverändert weiter, nur ohne Werbung. Sie können Ihre Entscheidung jederzeit ändern: <em>Einstellungen → Werbung → Einwilligung zu Anzeigen ändern</em>.</p>
+<h3>Was der Build erzwingt</h3>
+<p>Der Build der App bricht ab, wenn eine Abhängigkeit eine Berechtigung mitbringt, die nicht ausdrücklich in einer Erwartungsliste steht. Die Liste umfasst derzeit: Netzzugang, Netzstatus, Abrechnung über Google Play sowie zwei Steuerberechtigungen des Werbe-SDK (WAKE_LOCK, FOREGROUND_SERVICE), die keinen Zugriff auf Ihre Daten geben. Kein Speicher-, Kamera-, Kontakt- oder Standortzugriff.</p>
+<h2>Rechtsgrundlage</h2>
+<p>Für die Verarbeitung Ihrer Dokumente: keine, weil sie nicht bei uns stattfindet — sie erfolgt ausschließlich auf Ihrem Gerät durch Sie selbst.</p>
+<p>Für die Auslieferung von Werbung und den Zugriff auf Ihr Endgerät zu diesem Zweck: Ihre <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO sowie § 165 Abs. 3 TKG 2021). Sie ist jederzeit mit Wirkung für die Zukunft widerrufbar — siehe „Einwilligung" oben.</p>
+<p>Für die Abwicklung eines Kaufs: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO), abgewickelt durch Google.</p>
+<h2>Ihre Rechte</h2>
+<p>Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) richten sich gegen einen Verantwortlichen, der Daten verarbeitet. Da bei uns keine Daten ankommen, können wir weder Auskunft geben noch etwas löschen. Alles, was die App speichert, liegt auf Ihrem Gerät und kann dort von Ihnen selbst gelöscht werden: über <em>Einstellungen → Zwischenspeicher</em>, über das Löschen gespeicherter Zuordnungstabellen, oder durch Deinstallation der App.</p>
+<p>Soweit Google im Rahmen der Werbeauslieferung Daten verarbeitet, richten sich diese Rechte gegen Google; die Wege dorthin stehen in Googles Datenschutzerklärung.</p>
+<p>Beschwerderecht bei einer Aufsichtsbehörde: Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, dsb@dsb.gv.at.</p>
+<h2>Kauf und Abrechnung</h2>
+<p>Die App ist kostenlos. Der Einmalkauf „Werbung entfernen" läuft über Google Play. Zahlungsdaten und Kaufhistorie verarbeitet Google als eigener Verantwortlicher; wir erhalten nur aggregierte Verkaufszahlen ohne Personenbezug. Ob der Kauf getätigt wurde, fragt die App bei Google Play ab und merkt sich das Ergebnis auf dem Gerät.</p>
+<h2>Kinder</h2>
+<p>Die App richtet sich an Erwachsene. Sie enthält Werbung, ist aber nicht auf Kinder ausgerichtet und nimmt nicht am Programm „Für Familien geeignet" teil. Verknüpfungen zu sozialen Netzwerken gibt es nicht.</p>
+<h2>Grenzen der App — ehrlich gesagt</h2>
+<p>Die automatische Erkennung findet <strong>Muster, keine Bedeutung</strong>. Sie kann sensible Stellen übersehen, besonders wenn sie in Tabellen, in Handschrift oder in schlecht lesbaren Scans stehen. Die App zeigt Ihnen deshalb vor dem Speichern eine Vorschau des Ergebnisses und einen Prüfbericht, der ausdrücklich unterscheidet zwischen dem, was nachgewiesen wurde, und dem, was auf diesem Gerät nicht prüfbar ist. <strong>Die Verantwortung für die Durchsicht bleibt bei Ihnen.</strong></p>
+<h2>Änderungen</h2>
+<p>Wesentliche Änderungen dieser Erklärung werden hier mit neuem Stand-Datum veröffentlicht.</p></main>
+</body>
+</html>
