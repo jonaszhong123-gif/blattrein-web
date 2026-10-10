@@ -47,7 +47,7 @@ address { font-style: normal; }
 <body>
 <main>
 <h1>Datenschutzerklärung — Blattrein</h1>
-<p class="stand">Stand: 22. August 2026</p>
+<p class="stand">Stand: 10. Oktober 2026</p>
 <h2>Wer ist verantwortlich</h2>
 <p>Weibin Zhong<br> Kudlichgasse 45/9<br> 9020 Klagenfurt am Wörthersee<br> Österreich</p>
 <p>E-Mail: zhongweibin@outlook.com</p>
@@ -58,12 +58,14 @@ address { font-style: normal; }
 <p><strong>Werbung entfernen:</strong> einmaliger Kauf in der App. Danach lädt die App keine Anzeigen mehr.</p>
 <p>Es gibt kein Benutzerkonto, keine Registrierung, keine Analyse und keine Absturzberichte.</p>
 <h2>Welche Daten verarbeitet werden</h2>
-<p><strong>Die von Ihnen geöffneten PDF-Dokumente.</strong> Sie wählen eine Datei selbst aus oder teilen sie in die App. Die App legt dafür eine Arbeitskopie im privaten, nur ihr zugänglichen Zwischenspeicher des Geräts an. Diese Arbeitskopie wird gelöscht, sobald ein Export erfolgreich abgeschlossen ist; spätestens beim nächsten Start der App wird der Import-Zwischen- speicher geleert. Über <em>Einstellungen → Zwischenspeicher</em> können Sie ihn jederzeit selbst leeren.</p>
+<p><strong>Die von Ihnen geöffneten PDF-Dokumente und Fotos.</strong> Sie wählen eine Datei selbst aus oder teilen sie in die App. Die App legt dafür eine Arbeitskopie im privaten, nur ihr zugänglichen Zwischenspeicher des Geräts an. Diese Arbeitskopie wird gelöscht, sobald ein Export erfolgreich abgeschlossen ist; spätestens beim nächsten Start der App wird der Import-Zwischenspeicher geleert. Über <em>Einstellungen → Zwischenspeicher</em> können Sie ihn jederzeit selbst leeren.</p>
 <p><strong>Die fertige, bereinigte Kopie.</strong> Sie liegt bis zum Speichern oder Teilen ebenfalls im privaten Zwischenspeicher und wird nach kurzer Zeit automatisch gelöscht.</p>
-<p><strong>Die Zuordnungstabelle für die Rückführung</strong> (nur bei „An KI schicken"): Damit Sie eine Antwort der KI später wieder in echte Werte übersetzen können, speichert die App die Zuordnung von Platzhalter zu Originalwert. Diese Tabelle wird mit AES-256-GCM verschlüsselt; der Schlüssel liegt im Android-Schlüsselspeicher des Geräts und verlässt dieses nicht. Die Dateinamen enthalten keinen Dokumentnamen. Sie können gespeicherte Tabellen im Bildschirm „KI-Antwort zurückübersetzen" einzeln löschen.</p>
+<p><strong>Die Zuordnungstabelle für die Rückführung</strong> (nur bei „An KI schicken“): Damit Sie eine Antwort der KI später wieder in echte Werte übersetzen können, speichert die App die Zuordnung von Platzhalter zu Originalwert. Diese Tabelle wird mit AES-256-GCM verschlüsselt; der Schlüssel liegt im Android-Schlüsselspeicher des Geräts und verlässt dieses nicht. Die Dateinamen enthalten keinen Dokumentnamen. Sie können gespeicherte Tabellen im Bildschirm „KI-Antwort zurückübersetzen“ einzeln löschen.</p>
 <h2>Was das Gerät verlässt — und was nicht</h2>
 <h3>Dokumente: nichts</h3>
-<p>Es gibt in der App keine Stelle, an der Seitentext, Dateibytes oder Dateinamen an eine Netzwerkschnittstelle übergeben werden. Die Texterkennung (ML Kit von Google) läuft vollständig offline; das Erkennungsmodell ist in der App enthalten und wird nicht nachgeladen. Die Zuordnungstabellen für die Rückführung liegen verschlüsselt auf dem Gerät.</p>
+<p>Es gibt in der App keine Stelle, an der Seitentext, Dateibytes oder Dateinamen an eine Netzwerkschnittstelle übergeben werden. Die Texterkennung (ML Kit von Google) läuft auf dem Gerät; das Erkennungsmodell ist in der App enthalten und wird nicht nachgeladen. Seitenbilder und erkannter Text werden nicht übertragen. Die Zuordnungstabellen für die Rückführung liegen verschlüsselt auf dem Gerät.</p>
+<h3>Texterkennung: technische Diagnosedaten an Google</h3>
+<p>ML Kit sendet laut Google bei bestehender Netzverbindung technische Diagnose- und Nutzungsdaten an Google: Gerätehersteller, Modell und Android-Version, Paketname und App-Version, Leistungswerte wie die Verarbeitungsdauer, Bildformat und -größe, Fehlercodes sowie eine Kennung pro Installation, die laut Google nicht dazu bestimmt ist, Sie oder Ihr Gerät eindeutig zu identifizieren. Die Übertragung ist verschlüsselt; Google gibt diese Daten nach eigener Angabe nicht an Dritte weiter. Inhalte Ihrer Dokumente gehören nicht dazu. Einzelheiten: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
 <p>Die App funktioniert vollständig ohne Netzverbindung. Wenn Sie sichergehen wollen: Flugmodus einschalten — Öffnen, Erkennen, Schwärzen, Exportieren und Speichern funktionieren unverändert weiter.</p>
 <h3>Werbung: technische Daten an Google</h3>
 <p>Für die Auslieferung einer Anzeige stellt Ihr Gerät eine Verbindung zu Google her. Google verarbeitet dabei als eigener Verantwortlicher unter anderem Ihre IP-Adresse (und daraus eine grobe, ortsbezogene Zuordnung), Angaben zu Gerät und Betriebssystem sowie den Namen und die Version dieser App. Einzelheiten und die Widerspruchsmöglichkeiten stehen in Googles Datenschutzerklärung: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> und <a href="https://business.safety.google/adsprocessing">https://business.safety.google/adsprocessing</a></p>
@@ -72,7 +74,7 @@ address { font-style: normal; }
 <ol>
 <li><strong>Anzeigen nur auf dem Startbildschirm.</strong> Auf der Durchsicht, im Export und in der KI-Ansicht ist Ihr Dokument sichtbar; dort erscheint keine Anzeige.</li>
 <li><strong>Keine Werbe-ID.</strong> Die Berechtigung <code>com.google.android.gms.permission.AD_ID</code> ist aus der App entfernt. Ohne sie gibt es keine geräteübergreifende Wiedererkennung durch das Werbenetz.</li>
-<li><strong>Nicht personalisiert.</strong> Jede Anzeigenanfrage ist als nicht-personalisiert gekennzeichnet.</li>
+<li><strong>Nicht personalisiert.</strong> Jede Anzeigenanfrage ist als nicht personalisiert gekennzeichnet.</li>
 </ol>
 <h3>Einwilligung</h3>
 <p>Vor der ersten Anzeige fragt die App über die Einwilligungsverwaltung von Google (User Messaging Platform) Ihre Einwilligung ab. Ohne Einwilligung wird keine Anzeige geladen; die App funktioniert dann unverändert weiter, nur ohne Werbung. Sie können Ihre Entscheidung jederzeit ändern: <em>Einstellungen → Werbung → Einwilligung zu Anzeigen ändern</em>.</p>
@@ -80,19 +82,19 @@ address { font-style: normal; }
 <p>Der Build der App bricht ab, wenn eine Abhängigkeit eine Berechtigung mitbringt, die nicht ausdrücklich in einer Erwartungsliste steht. Die Liste umfasst derzeit: Netzzugang, Netzstatus, Abrechnung über Google Play sowie zwei Steuerberechtigungen des Werbe-SDK (WAKE_LOCK, FOREGROUND_SERVICE), die keinen Zugriff auf Ihre Daten geben. Kein Speicher-, Kamera-, Kontakt- oder Standortzugriff.</p>
 <h2>Rechtsgrundlage</h2>
 <p>Für die Verarbeitung Ihrer Dokumente: keine, weil sie nicht bei uns stattfindet — sie erfolgt ausschließlich auf Ihrem Gerät durch Sie selbst.</p>
-<p>Für die Auslieferung von Werbung und den Zugriff auf Ihr Endgerät zu diesem Zweck: Ihre <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO sowie § 165 Abs. 3 TKG 2021). Sie ist jederzeit mit Wirkung für die Zukunft widerrufbar — siehe „Einwilligung" oben.</p>
+<p>Für die Auslieferung von Werbung und den Zugriff auf Ihr Endgerät zu diesem Zweck: Ihre <strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO sowie § 165 Abs. 3 TKG 2021). Sie ist jederzeit mit Wirkung für die Zukunft widerrufbar — siehe „Einwilligung“ oben.</p>
 <p>Für die Abwicklung eines Kaufs: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO), abgewickelt durch Google.</p>
 <h2>Ihre Rechte</h2>
-<p>Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) richten sich gegen einen Verantwortlichen, der Daten verarbeitet. Da bei uns keine Daten ankommen, können wir weder Auskunft geben noch etwas löschen. Alles, was die App speichert, liegt auf Ihrem Gerät und kann dort von Ihnen selbst gelöscht werden: über <em>Einstellungen → Zwischenspeicher</em>, über das Löschen gespeicherter Zuordnungstabellen, oder durch Deinstallation der App.</p>
+<p>Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) richten sich gegen einen Verantwortlichen, der Daten verarbeitet. Da bei uns keine Daten ankommen, können wir weder Auskunft geben noch etwas löschen. Alles, was die App speichert, liegt auf Ihrem Gerät und kann dort von Ihnen selbst gelöscht werden: über <em>Einstellungen → Zwischenspeicher</em>, über das Löschen gespeicherter Zuordnungstabellen oder durch Deinstallation der App.</p>
 <p>Soweit Google im Rahmen der Werbeauslieferung Daten verarbeitet, richten sich diese Rechte gegen Google; die Wege dorthin stehen in Googles Datenschutzerklärung.</p>
 <p>Beschwerderecht bei einer Aufsichtsbehörde: Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, dsb@dsb.gv.at.</p>
 <h2>Kauf und Abrechnung</h2>
-<p>Die App ist kostenlos. Der Einmalkauf „Werbung entfernen" läuft über Google Play. Zahlungsdaten und Kaufhistorie verarbeitet Google als eigener Verantwortlicher; wir erhalten nur aggregierte Verkaufszahlen ohne Personenbezug. Ob der Kauf getätigt wurde, fragt die App bei Google Play ab und merkt sich das Ergebnis auf dem Gerät.</p>
+<p>Die App ist kostenlos. Der Einmalkauf „Werbung entfernen“ läuft über Google Play. Zahlungsdaten und Kaufhistorie verarbeitet Google als eigener Verantwortlicher; wir erhalten nur aggregierte Verkaufszahlen ohne Personenbezug. Ob der Kauf getätigt wurde, fragt die App bei Google Play ab und merkt sich das Ergebnis auf dem Gerät.</p>
 <h2>Kinder</h2>
-<p>Die App richtet sich an Erwachsene. Sie enthält Werbung, ist aber nicht auf Kinder ausgerichtet und nimmt nicht am Programm „Für Familien geeignet" teil. Verknüpfungen zu sozialen Netzwerken gibt es nicht.</p>
+<p>Die App richtet sich an Erwachsene. Sie enthält Werbung, ist aber nicht auf Kinder ausgerichtet und nimmt nicht am Programm „Für Familien geeignet“ teil. Verknüpfungen zu sozialen Netzwerken gibt es nicht.</p>
 <h2>Grenzen der App — ehrlich gesagt</h2>
 <p>Die automatische Erkennung findet <strong>Muster, keine Bedeutung</strong>. Sie kann sensible Stellen übersehen, besonders wenn sie in Tabellen, in Handschrift oder in schlecht lesbaren Scans stehen. Die App zeigt Ihnen deshalb vor dem Speichern eine Vorschau des Ergebnisses und einen Prüfbericht, der ausdrücklich unterscheidet zwischen dem, was nachgewiesen wurde, und dem, was auf diesem Gerät nicht prüfbar ist. <strong>Die Verantwortung für die Durchsicht bleibt bei Ihnen.</strong></p>
 <h2>Änderungen</h2>
-<p>Wesentliche Änderungen dieser Erklärung werden hier mit neuem Stand-Datum veröffentlicht.</p></main>
+<p>Wesentliche Änderungen dieser Erklärung werden hier mit neuem Stand veröffentlicht.</p></main>
 </body>
 </html>
