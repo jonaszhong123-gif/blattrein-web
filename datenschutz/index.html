@@ -9,45 +9,51 @@
 <meta name="robots" content="noindex, follow">
 <title>Datenschutzerklärung — Blattrein</title>
 <style>
+/* Wie in der App: weisses Papier auf einem hellblauen Tisch. */
 :root {
-  --grund: #F0E9D8;
-  --schrift: #1C2B22;
-  --leise: #5C6B60;
-  --linie: #D6CDB8;
-  --gruen: #1E3A2B;
+  --tisch: #C3DBEF;
+  --papier: #FFFFFF;
+  --tinte: #0E1114;
+  --leise: #4A565F;
+  --linie: #0E1114;
+  --marke: #FFC81F;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  padding: 3rem 1.25rem 5rem;
-  background: var(--grund);
-  color: var(--schrift);
-  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+  padding: 2.5rem 1rem 4rem;
+  background: var(--tisch);
+  color: var(--tinte);
+  font: 17px/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
         "Helvetica Neue", Arial, sans-serif;
 }
-main { max-width: 42rem; margin: 0 auto; }
-h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .35rem; }
-h2 { font-size: 1.25rem; margin: 2.75rem 0 .75rem;
-     padding-top: 1.25rem; border-top: 1px solid var(--linie); }
-h3 { font-size: 1.02rem; margin: 1.75rem 0 .5rem; color: var(--gruen); }
+main {
+  max-width: 44rem; margin: 0 auto; background: var(--papier);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+h1 { font-size: clamp(1.7rem, 6vw, 2.5rem); line-height: 1.1; margin: 0 0 .5rem;
+     letter-spacing: -.025em; font-weight: 800; hyphens: auto; }
+h2 { font-size: 1.35rem; line-height: 1.25; margin: 2.75rem 0 .75rem;
+     padding-top: 1.25rem; border-top: 2px solid var(--linie); letter-spacing: -.012em; }
+h3 { font-size: 1.05rem; margin: 1.75rem 0 .5rem; }
 p, li { margin: 0 0 .9rem; }
 ul, ol { padding-left: 1.3rem; }
-a { color: var(--gruen); overflow-wrap: anywhere; }
-code { font-size: .92em; background: #E4DCC7; padding: .1em .35em;
-       border-radius: .2em; overflow-wrap: anywhere; }
-.stand { color: var(--leise); font-size: .92rem; margin-bottom: 2.5rem; }
+a { color: inherit; text-decoration-color: var(--marke); text-decoration-thickness: 3px;
+    text-underline-offset: 3px; overflow-wrap: anywhere; }
+code { font-size: .92em; background: #E9EEF3; padding: .1em .35em; overflow-wrap: anywhere; }
+.stand { color: var(--leise); font-size: .95rem; margin-bottom: 2.25rem; }
 address { font-style: normal; }
 @media (prefers-color-scheme: dark) {
-  :root { --grund: #141815; --schrift: #E7E3D6; --leise: #9AA79C;
-          --linie: #2E3830; --gruen: #A8C9B0; }
-  code { background: #232B25; }
+  :root { --tisch: #13202B; --papier: #1B2A37; --tinte: #EEF3F7; --leise: #A9BAC8; --linie: #4A5F71; }
+  code { background: #26384A; }
 }
 </style>
 </head>
 <body>
 <main>
 <h1>Datenschutzerklärung — Blattrein</h1>
-<p class="stand">Stand: 10. Oktober 2026</p>
+<p class="stand">Stand: 23. Dezember 2026</p>
 <h2>Wer ist verantwortlich</h2>
 <p>Weibin Zhong<br> Kudlichgasse 45/9<br> 9020 Klagenfurt am Wörthersee<br> Österreich</p>
 <p>E-Mail: zhongweibin@outlook.com</p>
@@ -59,8 +65,9 @@ address { font-style: normal; }
 <p>Es gibt kein Benutzerkonto, keine Registrierung, keine Analyse und keine Absturzberichte.</p>
 <h2>Welche Daten verarbeitet werden</h2>
 <p><strong>Die von Ihnen geöffneten PDF-Dokumente und Fotos.</strong> Sie wählen eine Datei selbst aus oder teilen sie in die App. Die App legt dafür eine Arbeitskopie im privaten, nur ihr zugänglichen Zwischenspeicher des Geräts an. Diese Arbeitskopie wird gelöscht, sobald ein Export erfolgreich abgeschlossen ist; spätestens beim nächsten Start der App wird der Import-Zwischenspeicher geleert. Über <em>Einstellungen → Zwischenspeicher</em> können Sie ihn jederzeit selbst leeren.</p>
+<p><strong>Seiten, die Sie über „Fotografieren“ aufnehmen.</strong> Die Aufnahme macht die Kamera-App Ihres Geräts; Blattrein hat keinen Kamerazugriff und bekommt nur das fertige Bild. Es liegt im privaten Zwischenspeicher der App und wird gelöscht, sobald Sie die Bearbeitung beenden. Wurde sie unterbrochen, wird es bei einem späteren Start der App entfernt, wenn es älter als eine Stunde ist. Ob die Kamera-App zusätzlich eine eigene Kopie behält, hängt von dieser App ab.</p>
 <p><strong>Die fertige, bereinigte Kopie.</strong> Sie liegt bis zum Speichern oder Teilen ebenfalls im privaten Zwischenspeicher und wird nach kurzer Zeit automatisch gelöscht.</p>
-<p><strong>Die Zuordnungstabelle für die Rückführung</strong> (nur bei „An KI schicken“): Damit Sie eine Antwort der KI später wieder in echte Werte übersetzen können, speichert die App die Zuordnung von Platzhalter zu Originalwert. Diese Tabelle wird mit AES-256-GCM verschlüsselt; der Schlüssel liegt im Android-Schlüsselspeicher des Geräts und verlässt dieses nicht. Die Dateinamen enthalten keinen Dokumentnamen. Sie können gespeicherte Tabellen im Bildschirm „KI-Antwort zurückübersetzen“ einzeln löschen.</p>
+<p><strong>Die Zuordnungstabelle für die Rückführung</strong> (nur wenn Sie „KI-Text“ verwenden): Damit Sie eine Antwort der KI später wieder in echte Werte übersetzen können, speichert die App die Zuordnung von Platzhalter zu Originalwert. Diese Tabelle wird mit AES-256-GCM verschlüsselt; der Schlüssel liegt im Android-Schlüsselspeicher des Geräts und verlässt dieses nicht. Die Dateinamen enthalten keinen Dokumentnamen. Sie können gespeicherte Tabellen im Bildschirm „Platzhalter in KI-Antwort ersetzen“ einzeln löschen.</p>
 <h2>Was das Gerät verlässt — und was nicht</h2>
 <h3>Dokumente: nichts</h3>
 <p>Es gibt in der App keine Stelle, an der Seitentext, Dateibytes oder Dateinamen an eine Netzwerkschnittstelle übergeben werden. Die Texterkennung (ML Kit von Google) läuft auf dem Gerät; das Erkennungsmodell ist in der App enthalten und wird nicht nachgeladen. Seitenbilder und erkannter Text werden nicht übertragen. Die Zuordnungstabellen für die Rückführung liegen verschlüsselt auf dem Gerät.</p>
